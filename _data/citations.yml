@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-25'
+  last_updated: '2026-11-30'
 papers:
   Tro-X7MAAAAJ:0CzhzZyukY4C:
     citations: 0
@@ -190,7 +190,7 @@ papers:
     title: E cient Sampling of Constraint Spaces in Practice
     year: '2024'
   Tro-X7MAAAAJ:cWzG1nlazyYC:
-    citations: 7
+    citations: 8
     title: 'Geodesic algorithms: an experimental study'
     year: '2019'
   Tro-X7MAAAAJ:dhFuZR0502QC:
