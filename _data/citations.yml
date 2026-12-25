@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-14'
+  last_updated: '2026-12-25'
 papers:
   Tro-X7MAAAAJ:0CzhzZyukY4C:
     citations: 0
@@ -22,7 +22,7 @@ papers:
     title: Randomized control in performance analysis and empirical asset pricing
     year: '2024'
   Tro-X7MAAAAJ:4vMrXwiscB8C:
-    citations: 16
+    citations: 18
     title: Enumeration of 2-level polytopes
     year: '2019'
   Tro-X7MAAAAJ:4xDN1ZYqzskC:
@@ -30,7 +30,7 @@ papers:
     title: Counting linear extensions with volume computation
     year: '2022'
   Tro-X7MAAAAJ:5MTHONV0fEkC:
-    citations: 5
+    citations: 7
     title: Fast floating-point filters for robust predicates
     year: '2023'
   Tro-X7MAAAAJ:6ZxmRoH8BuwC:
@@ -82,7 +82,7 @@ papers:
     title: Fast robust arithmetics for geometric algorithms and applications to GIS
     year: '2021'
   Tro-X7MAAAAJ:F1b5ZUV5XREC:
-    citations: 17
+    citations: 19
     title: Truncated log-concave sampling for convex bodies with Reflective Hamiltonian Monte Carlo
     year: '2023'
   Tro-X7MAAAAJ:F9fV5C73w3QC:
@@ -202,7 +202,7 @@ papers:
     title: An implementation of range trees with fractional cascading in C++
     year: '2011'
   Tro-X7MAAAAJ:fbc8zXXH2BUC:
-    citations: 33
+    citations: 34
     title: Practical volume approximation of high-dimensional convex bodies, applied to modeling portfolio dependencies and financial crises
     year: '2023'
   Tro-X7MAAAAJ:hqOjcs7Dif8C:
